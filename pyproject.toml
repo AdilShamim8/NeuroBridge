@@ -43,7 +43,7 @@ anthropic = ["anthropic>=2.11.0"]
 langchain = ["langchain>=1.4.10"]
 redis = ["redis>=8.1.0"]
 server = [
-  "fastapi>=0.100.0,<1.0.0",
+  "fastapi>=0.162.5,<1.0.0",
   "uvicorn>=0.54.0,<1.0.0",
 ]
 ml = [
@@ -67,7 +67,7 @@ dev = [
   "mypy>=2.4.1",
   "scikit-learn>=1.7.2,<2.0.0",
   "joblib>=1.6.0,<2.0.0",
-  "fastapi>=0.100.0,<1.0.0",
+  "fastapi>=0.162.5,<1.0.0",
   "httpx>=0.27.0",
   "uvicorn>=0.54.0,<1.0.0",
 ]
