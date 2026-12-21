@@ -12,13 +12,13 @@
     "a11y:ci": "node scripts/a11y-audit.mjs --serve"
   },
   "dependencies": {
-    "@next/mdx": "^16.5.0",
+    "@next/mdx": "^16.5.3",
     "@vercel/og": "^1.0.3",
     "clsx": "^2.1.1",
     "flexsearch": "^0.8.205",
     "framer-motion": "^14.14.0",
     "lucide-react": "^1.87.0",
-    "next": "16.5.1",
+    "next": "16.5.3",
     "next-mdx-remote": "^6.0.0",
     "react": "19.3.1",
     "react-dom": "18.3.1",
@@ -29,12 +29,12 @@
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^18.3.1",
     "autoprefixer": "^10.7.1",
     "next-sitemap": "^4.2.3",
     "playwright": "^1.65.1",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
