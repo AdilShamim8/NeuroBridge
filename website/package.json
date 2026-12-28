@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@next/mdx": "^16.5.3",
-    "@vercel/og": "^1.0.3",
+    "@vercel/og": "^1.4.0",
     "clsx": "^2.1.1",
     "flexsearch": "^0.8.205",
     "framer-motion": "^14.14.0",
