@@ -16,7 +16,7 @@
     "@vercel/og": "^1.4.0",
     "clsx": "^2.1.1",
     "flexsearch": "^0.8.205",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "next-mdx-remote": "^6.0.0",
